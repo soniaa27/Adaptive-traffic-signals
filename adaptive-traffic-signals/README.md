@@ -10,7 +10,6 @@ It combines **YOLOv8-based vehicle detection**, **Reinforcement Learning (RL)** 
 - Smart traffic signal optimization with RL
 - SUMO traffic simulation integration
 - Streamlit-based live dashboard
-- Designed for hackathon-ready deployment
 
 ---
 
