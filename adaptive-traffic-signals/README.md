@@ -1,4 +1,4 @@
-# Adaptive Traffic Signals Hackathon Starter
+# Adaptive Traffic Signals 
 
 This project demonstrates an AI-powered adaptive traffic light system designed to reduce congestion in cities like Bangalore.  
 It combines **YOLOv8-based vehicle detection**, **Reinforcement Learning (RL)** optimization, and **SUMO simulation** to create smarter intersections.
@@ -36,11 +36,6 @@ streamlit run dashboard.py
 ```
 
 ---
-
-## 🧩 Hackathon Pitch Points
-- Novel approach combining **AI + RL + Simulation**
-- Real-world problem focus (Bangalore traffic)
-- Can be deployed with **edge devices** (Raspberry Pi) & real-time camera feeds
 
 ---
 
